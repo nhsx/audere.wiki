@@ -15,3 +15,10 @@
 * Run `yarn start` from `FluStudy_us/`
 * Open `FluStudy_us/ios/fluathome.xcworkspace` in Xcode
 * Select the fluathome Debug scheme, hit the play button to build and run the app
+
+
+***
+
+# Customization
+
+* Most of the content in the app can be easily customized by editing `FluStudy_us/src/resources/ScreenConfig.ts`
