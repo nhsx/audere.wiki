@@ -21,4 +21,4 @@
 
 # Customization
 
-* Most of the content in the app can be easily customized by editing `FluStudy_us/src/resources/ScreenConfig.ts`
+* Most of the content in the app can be easily customized by editing `FluStudy_us/src/resources/ScreenConfig.ts` and `i18n/locales/en.json`
